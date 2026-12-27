@@ -14,32 +14,44 @@
 
 ---
 
-## About
+## About Me
 
 **Python Developer | Cybersecurity Specialist | Digital Forensics & Threat Intelligence | Building & Breaking to Learn**
 
-## Technical Skills
+## Skills & Technologies
+
+### Programming Languages
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Python-0d0000?style=for-the-badge&logo=python&logoColor=white&labelColor=660000" alt="Python" />
-  <img src="https://img.shields.io/badge/Flask-0d0000?style=for-the-badge&logo=flask&logoColor=white&labelColor=660000" alt="Flask" />
-  <img src="https://img.shields.io/badge/JavaScript-0d0000?style=for-the-badge&logo=javascript&logoColor=white&labelColor=660000" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/REST%20APIs-0d0000?style=for-the-badge&logoColor=white&labelColor=660000" alt="REST APIs" />
-  <img src="https://img.shields.io/badge/Git-0d0000?style=for-the-badge&logo=git&logoColor=white&labelColor=660000" alt="Git" />
-  <img src="https://img.shields.io/badge/SQLite-0d0000?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=660000" alt="SQLite" />
-  <img src="https://img.shields.io/badge/scikit--learn-0d0000?style=for-the-badge&logo=scikitlearn&logoColor=white&labelColor=660000" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/Linux-0d0000?style=for-the-badge&logo=linux&logoColor=white&labelColor=660000" alt="Linux" />
-  <img src="https://img.shields.io/badge/Docker-0d0000?style=for-the-badge&logo=docker&logoColor=white&labelColor=660000" alt="Docker" />
-  <img src="https://img.shields.io/badge/SQL-0d0000?style=for-the-badge&logoColor=white&labelColor=660000" alt="SQL" />
-  <img src="https://img.shields.io/badge/HTML5-0d0000?style=for-the-badge&logo=html5&logoColor=white&labelColor=660000" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-0d0000?style=for-the-badge&logo=css&logoColor=white&labelColor=660000" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Bash-0d0000?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=660000" alt="Bash" />
-  <img src="https://img.shields.io/badge/Wireshark-0d0000?style=for-the-badge&logo=wireshark&logoColor=white&labelColor=660000" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Nmap-0d0000?style=for-the-badge&logoColor=white&labelColor=660000" alt="Nmap" />
-  <img src="https://img.shields.io/badge/Burp%20Suite-0d0000?style=for-the-badge&logo=burpsuite&logoColor=white&labelColor=660000" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/Metasploit-0d0000?style=for-the-badge&logo=metasploit&logoColor=white&labelColor=660000" alt="Metasploit" />
-  <img src="https://img.shields.io/badge/Unity-0d0000?style=for-the-badge&logo=unity&logoColor=white&labelColor=660000" alt="Unity" />
-  <img src="https://img.shields.io/badge/C%23-0d0000?style=for-the-badge&logo=sharp&logoColor=white&labelColor=660000" alt="C#" />
+  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=sharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white" alt="SQL" />
+</p>
+
+### Frameworks & Tools
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge&logoColor=white" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit--learn" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
+</p>
+
+### Security Tools
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logoColor=white" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit" />
 </p>
 
 ## Cybersecurity Expertise
@@ -82,6 +94,8 @@ A Python search utility for structured logs and text datasets, designed to scan 
 A Python computer-vision tool that uses webcam hand gestures to control slideshows, scroll pages, and recognize common hand signs in real time.
 
 `Python` · `Computer Vision` · `Automation` · `Human-Computer Interaction`
+
+
 
 ## Beyond Technology
 
